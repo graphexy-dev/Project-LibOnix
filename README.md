@@ -14,6 +14,10 @@ LIBRADAT is a Windows desktop application for managing a library collection, rea
 
 The application keeps its database, user accounts, settings, logs, and backups in `%LOCALAPPDATA%\Libradat` on Windows. These local files are not part of the repository.
 
+### Build release files
+
+Install the packages from `requirements.txt` and `build-requirements.txt`, install Inno Setup, then run `powershell -ExecutionPolicy Bypass -File .\build_release.ps1`. The script creates a portable ZIP containing the application, README, MIT license, and example configuration, plus a Windows installer.
+
 ### Optional Google Drive backups
 
 Google Drive uses a desktop OAuth client supplied by each installation. Enable the Google Drive API in a Google Cloud project, create an OAuth client for a desktop application, and save its JSON file as `%LOCALAPPDATA%\Libradat\gdrive_client_secret.json`. Then connect from LIBRADAT's cloud backup settings. OAuth tokens stay in the local application data folder. Never commit the client file or token file.
@@ -31,6 +35,10 @@ LIBRADAT es una aplicación de escritorio para Windows que permite administrar e
 5. Completa el asistente inicial para configurar la biblioteca y crear la cuenta administradora.
 
 La aplicación guarda la base de datos, las cuentas, la configuración, las bitácoras y los respaldos en `%LOCALAPPDATA%\Libradat`. Esos archivos locales no forman parte del repositorio.
+
+### Crear los archivos de distribución
+
+Instala los paquetes de `requirements.txt` y `build-requirements.txt`, instala Inno Setup y ejecuta `powershell -ExecutionPolicy Bypass -File .\build_release.ps1`. El guion crea un ZIP portátil con la aplicación, el README, la licencia MIT y la configuración de ejemplo, además de un instalador para Windows.
 
 ### Respaldos opcionales en Google Drive
 

@@ -23,3 +23,8 @@ error.log
 # Generated local assets and temporary files
 /gdrive_logo_cache.png
 *.tmp
+
+# Build output
+/build/
+/dist/
+
