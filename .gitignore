@@ -1,0 +1,25 @@
+# Local and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Library data, accounts, configuration, and logs
+library.db*
+users.json
+libradat_config.json
+audit.log
+error.log
+
+# Backups and recovery copies
+/backups/
+/auto_backups/
+/fallas/
+
+# Local OAuth credentials and tokens
+**/gdrive_client_secret.json
+**/gdrive_token.json
+
+# Generated local assets and temporary files
+/gdrive_logo_cache.png
+*.tmp

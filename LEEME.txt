@@ -1,0 +1,5 @@
+Project LibOnix · LIBRADAT
+
+English: See README.md for Windows installation and setup, including optional Google Drive OAuth credentials.
+
+Español: Consulta README.md para instalar y configurar en Windows, incluidas las credenciales OAuth opcionales de Google Drive.

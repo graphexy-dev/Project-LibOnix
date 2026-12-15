@@ -1,0 +1,11 @@
+{
+  "language": "es",
+  "library_name": "",
+  "institution_short": "",
+  "institution_full": "",
+  "logo_path": "",
+  "logo2_path": "",
+  "inventory_limit_mode": "variable",
+  "inventory_limit_value": 0,
+  "backup_destination": "local"
+}
