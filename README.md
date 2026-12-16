@@ -4,6 +4,12 @@
 
 LIBRADAT is a Windows desktop application for managing a library collection, readers, staff, loans, returns, reports, and backups. Its interface supports Spanish and English.
 
+### Screenshots
+
+The catalog screen includes book search and filtering, an add/edit form, and the collection table.
+
+![LIBRADAT catalog: search, book editor, and collection table](docs/screenshots/catalogo.png)
+
 ### Run on Windows
 
 1. Install Python 3.10 or newer with Tcl/Tk.
@@ -25,6 +31,12 @@ Google Drive uses a desktop OAuth client supplied by each installation. Enable t
 ## Español
 
 LIBRADAT es una aplicación de escritorio para Windows que permite administrar el acervo, lectores, personal, préstamos, devoluciones, informes y respaldos. La interfaz está disponible en español e inglés.
+
+### Captura de pantalla
+
+El catálogo reúne la búsqueda y los filtros de libros, el formulario para agregar o editar registros y la tabla del acervo.
+
+![Catálogo de LIBRADAT: búsqueda, editor de libros y tabla del acervo](docs/screenshots/catalogo.png)
 
 ### Ejecutar en Windows
 
